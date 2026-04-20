@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0D17"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="El Sistema Solar"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/img_sistema_solar" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:lineSpacingExtra="4dp"
+            android:text="El Universo es un lugar enorme. Sus dimensiones son tan colosalmente grandes que incluso resultan difíciles de imaginar para los astrónomos más experimentados. Se trata de un lugar plagado de estrellas, nebulosas, galaxias, agujeros negros, planetas, lunas, asteroides y otros muchos tipos de objetos astronómicos. Sin embargo, en medio de toda esa inmensidad cósmica, existe un lugar, un pequeño rincón del universo que podemos considerar nuestro hogar; la cuna en la que todo comenzó para nuestra especie: ese lugar recibe el nombre de sistema solar."
+            android:textColor="#CCCCCC" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="16dp"
+            android:background="#333333" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Datos Curiosos"
+            android:textColor="#4FC3F7"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="• Edad: 4.600 millones de años.\n• Estrella: El Sol (99.8% de la masa).\n• Planetas: 8 oficiales y 5 enanos."
+            android:textColor="#BBBBBB" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/img_planetas" />
+
+    </LinearLayout>
+</ScrollView>
